@@ -1,0 +1,249 @@
+html{
+    margin: 0%;
+    padding: 0%;
+    height: 100%;
+
+}
+
+
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    height: 100%;
+    background-color: #121212;
+}
+
+.navbar {
+    background-color: #212121;
+    font-family: Poppins, sans-serif;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+
+.navdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo a{
+    font-size: 24px;
+    font-weight: 600;
+    color: #3b8ea5;
+   text-decoration: none;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+li {
+    list-style: none;
+    display: inline-block;
+}
+li a {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin-right: 25px;
+    text-decoration: none;
+}
+li a:hover {
+    color: #3b8ea5;
+}
+li a:active {
+    color: #3b8ea5;
+}
+button{
+    width: 120px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.hero {
+    background-color: #121212;
+    justify-content: center;
+    width: 100%;
+}
+
+.container-hero {
+    position: relative;
+    text-align: left;
+    background-color: #212121;
+    padding: 64px;
+    border-radius: 20px;
+    height: 85vh;
+    align-content: center;
+    margin: 24px;
+}
+.container-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #3b8ea5;
+    text-align: left;
+}
+
+.container-hero h1, p{
+    margin-bottom: 24px;
+    max-width: 600px;
+    padding-bottom: 24px;
+}
+.container-hero p {
+    font-size: 24px;
+    font-weight: 400;
+    color: #ffffff;
+    text-align: justify;
+}
+.primary {
+    background-color: #3b8ea5;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 150px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.secondary {
+    background-color: transparent;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 150px;
+    margin: 8px;    
+    color: #3b8ea5;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.primary:hover, .secondary:hover {
+    transition: background-color 0.3s ease;
+}
+
+.primary:hover {
+    background-color: #225968;
+    a{
+        color: white;
+    }
+}
+.secondary:hover {
+    background-color: #303030;
+}
+.hero-image {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 64px;
+    width: 600px;
+}
+.container-feature{
+    position: relative;
+    text-align: center;
+    background-color: transparent;
+    padding: 48 px;
+    margin: 24px;
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+     justify-content: center;
+}
+.feature {
+    background-color: #212121;
+    border-radius: 16px;
+    padding: 12px;
+    width: 450px;
+    height: 250px;
+    margin: 12px;
+}
+.feature:hover {
+    background-color: #3b8ea5;
+    transition: background-color 0.3s ease;
+    h3{
+        color: #212121;
+    }
+}
+.feature  h3 {
+        font-size: 24px;
+        font-weight: 600;
+        color: #3b8ea5;
+        text-align: left;
+    }
+.feature p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #ffffff;
+        text-align: justify;
+    }   
+.feature h3, .feature p {
+        padding-left: 12px;
+        max-width: 400px;
+    }
+.feature-icon {
+    background-color:transparent;
+    width: 48px;
+    height: 48px;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    
+} 
+
+.container-card {
+    position: relative;
+    text-align: center;
+    background-color: transparent;
+    padding: 48 px;
+    margin: 24px;
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.card-gua {
+    background-color: #212121;
+    border-radius: 16px;
+    width: 350px;
+    height: 450px;
+    margin: 12px;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* biar radius gambar rapi */
+}
+
+.card-img-gua {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* biar gambar gak gepeng */
+}
+
+.body-card {
+    flex: 1;
+    text-align: justify;
+    color: #ffffff;
+    margin: 12px;
+}
+
+.card-button {
+    padding: 12px;
+    display: flex;
+    justify-content: right;
+
+}
+
+.card-button a {
+    background-color: #3b8ea5;
+    color: white;
+    padding: 8px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    max-width: 100%;
+    font-weight: 600;
+
+}
